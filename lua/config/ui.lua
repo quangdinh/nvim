@@ -29,18 +29,13 @@ require('vim._core.ui2').enable({
       wmsg = 'msg',
       typed_cmd = 'cmd',
     },
-    cmd = {
-      height = 2,
-    },
     dialog = {
       height = 2,
-    },
-    msg = {
-      height = 3,
-      timeout = 5000,
     },
     pager = {
       height = 1,
     },
   },
 })
+vim.opt.messagesopt:append('timeout:5000')
+vim.opt.messagesopt:append('maxheight:2')

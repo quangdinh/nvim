@@ -13,6 +13,7 @@ vim.api.nvim_create_autocmd("FileType", {
       global_keymaps_prefix = "<leader>k",
       kulala_keymaps_prefix = "",
       lsp = { formatter = true },
+      timeout = 600000,
     }
 
     require("kulala").setup(opts)
